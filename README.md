@@ -145,6 +145,7 @@ OK
 |---|---|
 | 7facbd1 | Move workflow to .github/workflows |
 | aabf8e1 | Add CI workflow |
+| 82e884d | Fix README |
 | 040a351 | Add README |
 | 7e31201 | Add unit tests |
 | a438e37 | Add geometry modules |
