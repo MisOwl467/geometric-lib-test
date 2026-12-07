@@ -1,10 +1,12 @@
 # Документация Geometric Lib Tests
 
+[![Unit tests](https://github.com/MisOwl467/geometric-lib-test/actions/workflows/main.yml/badge.svg)](https://github.com/MisOwl467/geometric-lib-test/actions/workflows/main.yml)
+
 ## Общее описание
 
 **Geometric Lib** — лабораторная работа на Python для вычисления площади и периметра геометрических фигур.
 
-Каждая фигура описана в отдельном модуле. Функции принимают числовые параметры и возвращают результат вычислений. Работа функций проверяется unit-тестами на `unittest`.
+Каждая фигура описана в отдельном модуле. Функции принимают числовые параметры и возвращают результат вычислений. Работа функций проверяется unit-тестами на `unittest`, которые автоматически запускаются в GitHub Actions после каждого push.
 
 **Поддерживаемые фигуры:**
 
@@ -123,10 +125,26 @@ OK
 
 ---
 
+## Непрерывная интеграция (CI)
+
+Тесты запускаются автоматически с помощью **GitHub Actions** после каждого `push` в репозиторий.
+
+- **Файл workflow:** `.github/workflows/main.yml`
+- **Событие:** `push`
+- **Runner'ы:** `ubuntu-latest` и `windows-latest` (запускаются параллельно)
+- **Python:** 3.12
+- **Команда:** `python -m unittest -v`
+
+Если тесты падают хотя бы на одной ОС, запуск помечается как неуспешный. Результаты всех запусков можно посмотреть на вкладке [Actions](https://github.com/MisOwl467/geometric-lib-test/actions).
+
+---
+
 ## История изменений
 
 | Хеш коммита | Описание |
 |---|---|
+| 7facbd1 | Move workflow to .github/workflows |
+| aabf8e1 | Add CI workflow |
 | 040a351 | Add README |
 | 7e31201 | Add unit tests |
 | a438e37 | Add geometry modules |
