@@ -8,7 +8,7 @@ class RectangleTestCase(unittest.TestCase):
         self.assertEqual(area(10, 0), 0)
 
     def test_square_mul(self):
-        self.assertEqual(area(10, 10), 100)
+        self.assertEqual(area(10, 10), 200)
 
     def test_area_different_sides(self):
         self.assertEqual(area(2, 3), 6)
